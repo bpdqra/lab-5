@@ -418,3 +418,16 @@ ul { list-style: none; }
   .footer-grid { grid-template-columns: 1fr; }
   .search-form input[type="search"] { width: 160px; }
 }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
+
+footer {
+  margin-top: auto;
+}
