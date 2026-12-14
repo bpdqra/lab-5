@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Афиша Йошкар-Олы — Ближайшие события и мероприятия</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-block">
+        <div class="logo-icon" aria-hidden="true">📅</div>
+        <div>
+          <a href="#" class="logo-title">Афиша города</a>
+          <p class="logo-subtitle">События. Впечатления. Люди.</p>
+        </div>
+      </div>
+      <div class="location-date">
+        <span class="city">📍 Йошкар-Ола</span>
+        <time datetime="2025-05-20" class="current-date">Вторник, 20 мая 2025</time>
+      </div>
+      <form class="search-form" action="#" method="get">
+        <label for="site-search" class="visually-hidden">Поиск мероприятий</label>
+        <input type="search" id="site-search" name="q" placeholder="Поиск мероприятий...">
+        <button type="submit" aria-label="Найти">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Категории мероприятий">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="#" class="active">Главная</a></li>
+        <li><a href="#">События</a></li>
+        <li><a href="#">Сегодня</a></li>
+        <li><a href="#">Выходные</a></li>
+        <li><a href="#">Театр</a></li>
+        <li><a href="#">Концерты</a></li>
+        <li><a href="#">Выставки</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container page-layout">
+    <div class="content-column">
+
+      <section class="featured-section" aria-labelledby="featured-heading">
+        <div class="section-header">
+          <h1 id="featured-heading">Ближайшие события</h1>
+          <a href="#" class="all-events-link">Все события →</a>
+        </div>
+        <article class="hero-card">
+          <figure class="hero-figure">
+            <img src="images/concert-main.jpg" alt="Сцена под открытым небом на большом летнем концерте в Йошкар-Оле">
+            <figcaption class="badge badge-blue">Концерт</figcaption>
+          </figure>
+          <div class="hero-content">
+            <div class="event-meta">
+              <span>📅 <time datetime="2025-05-24">24 мая 2025</time></span>
+              <span>🕒 <time datetime="19:00">19:00</time></span>
+            </div>
+            <h2>Большой летний концерт</h2>
+            <p class="hero-desc">Популярные артисты, живой звук и незабываемая атмосфера под открытым небом.</p>
+            <div class="hero-footer">
+              <span class="location-tag">📍 Центральный парк культуры</span>
+              <a href="#" class="btn btn-primary">Купить билеты →</a>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section class="events-grid-section" aria-labelledby="other-heading">
+        <h2 id="other-heading" class="section-title">Другие мероприятия</h2>
+        <div class="events-grid">
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/theatre.jpg" alt="Сцена спектакля">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-05-21">21 мая</time></span>
+                <span>🕒 <time datetime="18:30">18:30</time></span>
+              </div>
+              <h3>Спектакль «Новые горизонты»</h3>
+              <p class="card-place">📍 Театр им. Шкетана</p>
+              <div class="card-bottom">
+                <span class="tag">Театр</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/exhibition.jpg" alt="Экспозиция выставки">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-05-23">23 мая</time></span>
+                <span>🕒 <time datetime="11:00">11:00</time></span>
+              </div>
+              <h3>Выставка искусства</h3>
+              <p class="card-place">📍 Галерея Арт-Пространство</p>
+              <div class="card-bottom">
+                <span class="tag">Выставки</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/rock-fest.jpg" alt="Рок-фестиваль">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-05-25">25 мая</time></span>
+                <span>🕒 <time datetime="20:00">20:00</time></span>
+              </div>
+              <h3>Фестиваль «Город звука»</h3>
+              <p class="card-place">📍 Патриаршая площадь</p>
+              <div class="card-bottom">
+                <span class="tag">Концерты</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/cinema.jpg" alt="Кинопоказ">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-05-28">28 мая</time></span>
+                <span>🕒 <time datetime="19:30">19:30</time></span>
+              </div>
+              <h3>Кинопоказ на воздухе</h3>
+              <p class="card-place">📍 Царевококшайский кремль</p>
+              <div class="card-bottom">
+                <span class="tag">Кино</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/marathon.jpg" alt="Марафон">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-05-31">31 мая</time></span>
+                <span>🕒 <time datetime="10:00">10:00</time></span>
+              </div>
+              <h3>Городской марафон</h3>
+              <p class="card-place">📍 Набережная Брюгге</p>
+              <div class="card-bottom">
+                <span class="tag">Спорт</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <figure class="card-figure">
+              <img src="images/kids-party.jpg" alt="Детский праздник">
+              <figcaption class="visually-hidden">Афиша</figcaption>
+            </figure>
+            <div class="card-body">
+              <div class="event-meta">
+                <span>📅 <time datetime="2025-06-01">1 июня</time></span>
+                <span>🕒 <time datetime="14:00">14:00</time></span>
+              </div>
+              <h3>Детский праздник</h3>
+              <p class="card-place">📍 Парк Победы</p>
+              <div class="card-bottom">
+                <span class="tag">Детям</span>
+                <a href="#" class="btn btn-outline">Подробнее →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+
+    <aside class="sidebar" aria-label="Календарь и фильтры">
+      <section class="widget calendar-widget" aria-labelledby="calendar-heading">
+        <h2 id="calendar-heading" class="widget-title">Календарь событий</h2>
+        <div class="calendar-month">Май 2025</div>
+        <table class="calendar-table">
+          <thead>
+            <tr>
+              <th scope="col">Пн</th><th scope="col">Вт</th><th scope="col">Ср</th>
+              <th scope="col">Чт</th><th scope="col">Пт</th><th scope="col">Сб</th><th scope="col">Вс</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="muted">28</td><td class="muted">29</td><td class="muted">30</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+            <tr><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+            <tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr>
+            <tr><td>19</td><td class="selected-day">20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td></tr>
+            <tr><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td class="muted">1</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="widget filters-widget" aria-labelledby="filters-heading">
+        <div class="widget-header">
+          <h2 id="filters-heading" class="widget-title">Фильтры</h2>
+          <button type="reset" form="filter-form" class="reset-btn">Сбросить</button>
+        </div>
+        <form id="filter-form" class="filter-form" action="#" method="get">
+          <fieldset class="filter-group">
+            <legend>Категория</legend>
+            <label><input type="checkbox" name="cat" value="all" checked> Все категории</label>
+            <label><input type="checkbox" name="cat" value="concerts"> Концерты</label>
+            <label><input type="checkbox" name="cat" value="theatre"> Театр</label>
+            <label><input type="checkbox" name="cat" value="exhibitions"> Выставки</label>
+            <label><input type="checkbox" name="cat" value="cinema"> Кино</label>
+            <label><input type="checkbox" name="cat" value="sport"> Спорт</label>
+            <label><input type="checkbox" name="cat" value="kids"> Для детей</label>
+            <label><input type="checkbox" name="cat" value="lectures"> Лекции</label>
+            <label><input type="checkbox" name="cat" value="festivals"> Фестивали</label>
+          </fieldset>
+          <fieldset class="filter-group date-group">
+            <legend>Дата</legend>
+            <div class="date-inputs">
+              <label for="date-from">С <input type="date" id="date-from" name="date_from"></label>
+              <label for="date-to">По <input type="date" id="date-to" name="date_to"></label>
+            </div>
+          </fieldset>
+          <button type="submit" class="btn btn-primary btn-full">Показать события</button>
+        </form>
+      </section>
+
+      <section class="widget popular-widget" aria-labelledby="popular-heading">
+        <h2 id="popular-heading" class="widget-title">Популярные события</h2>
+        <ul class="popular-list">
+          <li>
+            <article class="popular-item">
+              <img src="images/food-fest.jpg" alt="Городской фестиваль еды">
+              <div>
+                <h3><a href="#">Городской фестиваль еды</a></h3>
+                <time datetime="2025-05-17">17 мая 2025</time>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="popular-item">
+              <img src="images/museum-night.jpg" alt="Ночь музеев">
+              <div>
+                <h3><a href="#">Ночь музеев</a></h3>
+                <time datetime="2025-05-18">18 мая 2025</time>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="popular-item">
+              <img src="images/jazz.jpg" alt="Джазовый вечер">
+              <div>
+                <h3><a href="#">Джазовый вечер</a></h3>
+                <time datetime="2025-05-22">22 мая 2025</time>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo-block">
+          <div class="logo-icon" aria-hidden="true">📅</div>
+          <div>
+            <strong class="logo-title">Афиша города</strong>
+            <p class="logo-subtitle">События. Впечатления. Люди.</p>
+          </div>
+        </div>
+        <ul class="social-links" aria-label="Социальные сети">
+          <li><a href="#" aria-label="ВКонтакте">VK</a></li>
+          <li><a href="#" aria-label="Телеграм">TG</a></li>
+          <li><a href="#" aria-label="Одноклассники">OK</a></li>
+          <li><a href="#" aria-label="Видеоканал">YT</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <h2>Разделы</h2>
+        <div class="footer-columns">
+          <ul>
+            <li><a href="#">События</a></li>
+            <li><a href="#">Театр</a></li>
+            <li><a href="#">Концерты</a></li>
+            <li><a href="#">Выставки</a></li>
+            <li><a href="#">Кино</a></li>
+          </ul>
+          <ul>
+            <li><a href="#">Спорт</a></li>
+            <li><a href="#">Детям</a></li>
+            <li><a href="#">Лекции</a></li>
+            <li><a href="#">Фестивали</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contacts">
+        <h2>Контакты</h2>
+        <address class="contact-address">
+          <p>📍 Йошкар-Ола, Ленинский проспект, д. 25</p>
+          <p>📞 <a href="tel:+78362451234">+7 (8362) 45-12-34</a></p>
+          <p>✉️ <a href="mailto:info@afisha-ola.ru">info@afisha-ola.ru</a></p>
+          <p>🕒 Пн–Пт: 9:00 – 18:00</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 Афиша города Йошкар-Ола. Все права защищены.</p>
+        <ul class="legal-links">
+          <li><a href="#">Карта сайта</a></li>
+          <li><a href="#">Политика конфиденциальности</a></li>
+          <li><a href="#">Пользовательское соглашение</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
